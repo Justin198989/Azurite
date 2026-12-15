@@ -29,7 +29,7 @@
     "mysql2": "^2.1.0",
     "rimraf": "^2.6.3",
     "sequelize": "^5.18.4",
-    "tedious": "^6.6.5",
+    "tedious": "^6.7.0",
     "tslib": "^1.9.3",
     "uri-templates": "^0.2.0",
     "uuid": "^3.3.2",
